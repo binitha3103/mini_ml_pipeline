@@ -9,3 +9,22 @@ MLflow is used to log parameters, metrics, and the model artifact for each run. 
 To run it, install the dependencies from the requirements file, open the notebook, run the cells in order, and then review the metrics and artifacts logged by MLflow.
 
 Notes: the dataset comes from scikit-learn, so you don’t need to upload it. Avoid committing large outputs or generated files unless they’re really necessary.
+
+## Model Performance
+
+The Logistic Regression model was evaluated on the test dataset.
+
+| Metric | Score |
+|---|---|
+| Accuracy | 98.2% |
+| Precision | 98.6% |
+| Recall | 98.6% |
+| F1-Score | 98.6% |
+
+## Project Screenshots
+
+### Model Evaluation Results
+![Model Results](model_results.png)
+
+### MLflow Experiment Tracking
+![MLflow Tracking](mlflow_tracking.png)
