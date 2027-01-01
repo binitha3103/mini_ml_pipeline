@@ -24,7 +24,9 @@ The Logistic Regression model was evaluated on the test dataset.
 ## Project Screenshots
 
 ### Model Evaluation Results
-![Model Results](model_results.png)
+
+![Model Evaluation Results](model_result.png)
 
 ### MLflow Experiment Tracking
-![MLflow Tracking](mlflow_tracking.png)
+
+![MLflow Experiment Tracking](mlflow_tracking.png)
